@@ -1,8 +1,8 @@
 class Fm < Formula
   desc "Command-line interface for Fastmail"
   homepage "https://github.com/MarkAtwood/fastmail-cli"
-  url "https://github.com/MarkAtwood/fastmail-cli/archive/refs/tags/v0.2.0.tar.gz"
-  sha256 "5dd124fe259cb34b49e8bcbc2ec479d7d00281069e3537a3651339b3c4191eeb"
+  url "https://github.com/MarkAtwood/fastmail-cli/archive/refs/tags/v0.3.0.tar.gz"
+  sha256 "73080f23de759308cb119a63063f83480583f6758b3a9b1ad1f862da3a0f3187"
   license "MIT"
 
   depends_on "go" => :build
